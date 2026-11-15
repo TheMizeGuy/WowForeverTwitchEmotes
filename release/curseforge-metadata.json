@@ -21,7 +21,7 @@
     "2.5.6",
     "1.15.9"
   ],
-  "license": "All Rights Reserved",
+  "license": "Custom License (the text of LICENSE)",
   "comments_enabled": true,
   "icon": "assets/curseforge-icon.png",
   "description": "release/curseforge-description.md",

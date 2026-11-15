@@ -28,4 +28,4 @@ Every Twitch global text face (`:)`, `:-P`, `:/`, `<3`, `O_o`, `B)` and the rest
 
 Found a bug? [Report it on GitHub](https://github.com/TheMizeGuy/WowForeverTwitchEmotes/issues).
 
-Made by **TheMizeGuy**. All Rights Reserved for the addon code and documentation. Emote artwork and provider trademarks remain with their respective rights holders. This project is not affiliated with or endorsed by the emote providers.
+Made by **TheMizeGuy**. The addon's code and documentation may be used, modified, and forked, as long as the fork credits TheMizeGuy and links back to the [source repository](https://github.com/TheMizeGuy/WowForeverTwitchEmotes); its LICENSE file has the terms. Emote artwork and provider trademarks remain with their respective rights holders. This project is not affiliated with or endorsed by the emote providers.
