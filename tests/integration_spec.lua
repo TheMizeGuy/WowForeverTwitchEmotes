@@ -34,10 +34,10 @@ local modules = { ["Core.lua"] = true, ["Text.lua"] = true, ["UI.lua"] = true, [
 local expectedPacks = { "bttv_global", "ffz_global", "seventv_global", "graycen", "erobb221" }
 for _, id in ipairs(expectedPacks) do modules["Packs/" .. id .. ".lua"] = true end
 -- One manifest per game type plus the Mainline family fallback, which retail (Standard) and Forever (Camelot) read
--- only when their own manifest is missing, so it carries both numbers. Titles name the game version.
+-- only when their own manifest is missing, so it carries the numbers of both. Titles name the game version.
 local manifests = {
-    ["TwitchEmotes.toc"] = "120105, 50504, 20506, 11509, 16001", ["TwitchEmotes_Mainline.toc"] = "120105, 16001",
-    ["TwitchEmotes_Standard.toc"] = "120105", ["TwitchEmotes_Camelot.toc"] = "16001",
+    ["TwitchEmotes.toc"] = "120105, 50504, 20506, 11509, 16001, 16002, 16100", ["TwitchEmotes_Mainline.toc"] = "120105, 16001, 16002, 16100",
+    ["TwitchEmotes_Standard.toc"] = "120105", ["TwitchEmotes_Camelot.toc"] = "16001, 16002, 16100",
     ["TwitchEmotes_Mists.toc"] = "50504", ["TwitchEmotes_TBC.toc"] = "20506", ["TwitchEmotes_Vanilla.toc"] = "11509",
 }
 local titles = {

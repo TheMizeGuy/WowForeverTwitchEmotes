@@ -56,6 +56,14 @@ class CheckInterfaceTest(unittest.TestCase):
         self.assertEqual(check_interface['interface_number']('1.15.9.70576'), 11509)
         self.assertEqual(check_interface['interface_number']('5.5.4.70631'), 50504)
 
+    def test_forever_manifests_already_declare_the_next_two_patches(self):
+        for version, interface in (('1.60.2.71200', 16002), ('1.61.0.71200', 16100)):
+            versions = {p: response(v) for p, v in LIVE.items()}
+            versions['wowf'] = response(version)
+            results = check_interface['check'](self.fetcher(versions), self.tocs)
+            self.assertEqual([ok for ok, _ in results], [True] * 5, version)
+            self.assertIn(f'wowf {version}: interface {interface} OK', results[4][1])
+
     def test_an_unreadable_product_fails_without_hiding_the_others(self):
         versions = {p: response(v) for p, v in LIVE.items()}
         versions['wow_classic'] = OSError('connection refused')
@@ -78,7 +86,7 @@ class CheckInterfaceTest(unittest.TestCase):
         with contextlib.redirect_stdout(output):
             self.assertEqual(check_interface['main'](self.fetcher(versions)), 0)
         self.assertEqual(len(output.getvalue().splitlines()), 5)
-        versions['wowf'] = response('1.61.0.71000')
+        versions['wowf'] = response('1.62.0.71000')
         with contextlib.redirect_stdout(io.StringIO()):
             self.assertEqual(check_interface['main'](self.fetcher(versions)), 1)
 

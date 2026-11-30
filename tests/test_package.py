@@ -121,8 +121,9 @@ class VerifyTests(unittest.TestCase):
                                                     'TwitchEmotes_Vanilla.toc'})
         self.assertEqual(set(package.FLAVOR_TITLES), set(package.FLAVOR_TOCS))
         for name in ('TwitchEmotes_Standard.toc', 'TwitchEmotes_Camelot.toc'):
-            self.assertIn(package.FLAVOR_TOCS[name], package.FLAVOR_TOCS['TwitchEmotes_Mainline.toc'].split(', '),
-                          'retail and Forever fall back to the Mainline manifest, so it must list their interfaces')
+            for value in package.FLAVOR_TOCS[name].split(', '):
+                self.assertIn(value, package.FLAVOR_TOCS['TwitchEmotes_Mainline.toc'].split(', '),
+                              'retail and Forever fall back to the Mainline manifest, so it must list their interfaces')
         for name, interface in package.FLAVOR_TOCS.items():
             for value in interface.split(', '):
                 self.assertRegex(value, r'^\d{5,6}$', name)

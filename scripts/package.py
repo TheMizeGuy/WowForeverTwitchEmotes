@@ -18,13 +18,14 @@ from texture_formats import texture_dimensions
 
 COMPRESSORS = ('libdeflate', 'zopfli', 'zlib')
 # One manifest per game type plus the Mainline family fallback; the Interface values are the live builds the
-# release was audited against. A client reads its game-type manifest (Standard for retail, Camelot for Forever)
-# before the family one and the bare TOC, so Mainline lists both of its numbers and the bare TOC lists every one.
+# release was audited against, plus 16002 and 16100 on the Forever manifests ahead of a 1.60.2 or 1.61.0 patch. A
+# client reads its game-type manifest (Standard for retail, Camelot for Forever) before the family one and the bare
+# TOC, so Mainline lists the numbers of both clients and the bare TOC lists every one.
 FLAVOR_TOCS = {
-    'TwitchEmotes.toc': '120105, 50504, 20506, 11509, 16001',
-    'TwitchEmotes_Mainline.toc': '120105, 16001',
+    'TwitchEmotes.toc': '120105, 50504, 20506, 11509, 16001, 16002, 16100',
+    'TwitchEmotes_Mainline.toc': '120105, 16001, 16002, 16100',
     'TwitchEmotes_Standard.toc': '120105',
-    'TwitchEmotes_Camelot.toc': '16001',
+    'TwitchEmotes_Camelot.toc': '16001, 16002, 16100',
     'TwitchEmotes_Mists.toc': '50504',
     'TwitchEmotes_TBC.toc': '20506',
     'TwitchEmotes_Vanilla.toc': '11509',
