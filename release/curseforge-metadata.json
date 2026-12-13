@@ -2,7 +2,7 @@
   "project_id": 1782760,
   "name": "Twitch Emotes WoW Forever",
   "slug": "twitch-emotes-wow-forever",
-  "summary": "Add animated Twitch, 7TV, BTTV and FFZ emotes to chat on WoW Forever, Retail and Classic. Search over 8,000 names and autocomplete with Tab. No Twitch login needed.",
+  "summary": "Add animated chat emotes from Twitch, 7TV, BTTV and FFZ to WoW Forever, Retail and Classic. Choose from 8,000+ bundled names, save favorites and autocomplete with Tab.",
   "main_category": "Chat & Communication",
   "additional_categories": [
     "Twitch Integration"
@@ -27,22 +27,49 @@
   "description": "release/curseforge-description.md",
   "gallery": [
     {
-      "file": "assets/screenshots/emote-browser.png",
-      "title": "Browse and save favorites",
-      "caption": "Search the collection, preview groups and return to favorites. Open the browser with /te.",
-      "width": 1069,
-      "height": 705,
-      "sha256": "3ca65cf21af21b863e12ee293a37c35a84e14e33b2c5e6d0daf75eebb07621a8",
+      "file": "assets/screenshots/listing/01-pick-an-emote-in-browse.png",
+      "title": "Pick an emote in Browse",
+      "caption": "Click an emote in Browse to insert its name in chat. Friends with the same emote enabled see the image. UI render.",
+      "width": 840,
+      "height": 473,
+      "sha256": "0b53f8573517639f7df50511080eb8ff49077537747b85000cd74095c5ffaebb",
       "featured": true
     },
     {
-      "file": "assets/screenshots/chat-display-settings.png",
-      "title": "Choose where emotes appear",
-      "caption": "Set emote size, choose which chats show emotes and control animation playback.",
-      "width": 1062,
-      "height": 705,
-      "sha256": "81cf41916802145d90584741d44d42e4d7b2621680a1e970c6870f8bab41b46a",
+      "file": "assets/screenshots/listing/02-autocomplete-while-you-type.png",
+      "title": "Autocomplete while you type",
+      "caption": "In an open chat box, start with a colon and two characters. Use the arrows to preview matches, Tab to insert and Enter to send. Keyboard guide.",
+      "width": 840,
+      "height": 473,
+      "sha256": "a282320d34742fce317d72e45af31f9d4fea7ab5496d5649de53d5971a911a2d",
       "featured": true
+    },
+    {
+      "file": "assets/screenshots/listing/03-set-your-emote-size.png",
+      "title": "Set your emote size",
+      "caption": "Open Settings to change the emote size, adjust playback speed or turn animation off. UI render.",
+      "width": 840,
+      "height": 473,
+      "sha256": "37a7ad7cf0ab15a29feaac4f69bf8846ed43ac3ebd4721716505c70207f3e782",
+      "featured": true
+    },
+    {
+      "file": "assets/screenshots/listing/04-pick-the-chats-that-show-emotes.png",
+      "title": "Pick the chats that show emotes",
+      "caption": "Choose where you see emotes, from party and raid to guild chat and whispers. UI render.",
+      "width": 840,
+      "height": 473,
+      "sha256": "477a61b662036065dc4f9182db9808b81eabf72e79e6837235d73684d20d0d3c",
+      "featured": true
+    },
+    {
+      "file": "assets/screenshots/listing/05-two-groups-one-name.png",
+      "title": "Two groups, one name",
+      "caption": "Choose which enabled group supplies the artwork when emote names overlap. UI render.",
+      "width": 840,
+      "height": 473,
+      "sha256": "d1531b594d7e86e5d0f3ddf84d0bd994a23ac8c0018f21a95a90d1ae5b80c424",
+      "featured": false
     }
   ]
 }

@@ -1,10 +1,8 @@
 {
-  "name": "Chat bubble",
-  "source": "assets/curseforge-icon.svg",
-  "source_sha256": "32f2174479bb437f17dfc22f5f68c7fbf47e66178bd98ebbd651d723c26dd135",
+  "name": "Laughing goblin",
   "asset": "assets/curseforge-icon.png",
-  "asset_sha256": "0195f5d5ecaafbb1d2fccbcdb0ab7213cadbec8ed6fb5386e28946c9abca647a",
+  "asset_sha256": "142c39ab1710fb3a764354a19c079e1058a1de8c116c2b264312907de074dec3",
   "width": 400,
   "height": 400,
-  "treatment": "An original winking chat bubble on a violet background."
+  "treatment": "Original AI-generated illustration of a goblin in a speech bubble. The image is the project avatar and is separate from the bundled emote artwork."
 }

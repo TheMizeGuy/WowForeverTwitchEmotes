@@ -1,18 +1,24 @@
-Your friends see the emote if they have it enabled. Everyone else sees its name as plain text. The same download works on WoW Forever, Retail, Classic Era, TBC Anniversary and Mists Classic.
+**Type an emote in guild chat and see it play right in the message.** Friends with the same emote enabled see the image. Everyone else sees its name. You can use it without a Twitch account.
 
 ## Send your first emote
 
-1. Choose your channel groups on first login and press **Finish**. Type `/te` or `/twitch` to change them later.
-2. Open chat and type `:` followed by at least two letters of a name. Use the arrow keys to preview suggestions.
-3. Press **Tab** to insert your choice. **Enter** sends the message as typed.
+1. On first login, choose your groups and press **Finish**. General and five channel groups start enabled. Type `/te` or `/twitch` to reopen the window.
+2. In chat, start a word with `:` followed by the first two letters of an emote name. Use Up and Down to preview matches.
+3. Press **Tab** to insert the highlighted name. Press **Enter** to send what’s in the chat box.
 
-In **Browse**, search all 66 groups, preview disabled groups and save favorites. Shift-click an emote in chat to insert its name into an open chat box. Click for options to hide it. Restore it under **Browse → Hidden**.
+Prefer to pick by sight? With chat open, click an emote in **Browse** to insert it. Use the star to save a favorite. With chat open, Shift-click an emote in a message to use it again.
 
-In **Settings**, choose which chats show emotes, adjust their size or turn off animation. When groups share a name, you can pick which image wins.
+## Choose what appears in chat
 
-## Before installing
+- **Channels** lists the 66 groups in this download. Tick the groups you want and press **Done**.
+- **Browse** searches within the group you select. Check **Enabled in chat** to use its emotes. If a name stays plain, check its capitalization and look in **Browse → Hidden**.
+- **Settings** lets you change size, turn animation off and choose the chats that show emotes. If two groups share a name, select the one you prefer and click **Use for shared names**.
 
-Allow about 200 MB for the download and 1.3 GB on disk. For a manual install, keep the folder named `TwitchEmotes` in `Interface\AddOns` so the game can find the artwork.
+## Can I add another channel?
+
+The artwork comes with the addon. The picker can’t fetch new packs from Twitch. To request a group or emote, leave a comment with the channel or provider link. The [source repository](https://github.com/TheMizeGuy/WowForeverTwitchEmotes) includes tools for building packs.
+
+One download supports WoW Forever, Retail, Classic Era, TBC Anniversary and Mists Classic. Allow about 200 MB to download and 1.3 GB on disk. If you install manually, keep the folder named `TwitchEmotes` in `Interface\AddOns`.
 
 [Report a bug](https://github.com/TheMizeGuy/WowForeverTwitchEmotes/issues) with your game version and steps to reproduce it.
 
