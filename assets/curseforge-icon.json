@@ -1,8 +1,20 @@
 {
-  "name": "Laughing goblin",
+  "name": "FeelsOkayMan",
+  "source_page": "https://7tv.app/emotes/01GB46137R000BJ5HR8F6XV8J1",
+  "source_url": "https://cdn.7tv.app/emote/01GB46137R000BJ5HR8F6XV8J1/4x.webp",
+  "provider": "7TV",
+  "provider_owner": "TrippyColour",
+  "source_sha256": "afd555eb4b3f1331604f6e04173e3b6133af0b496674d66aea27898440602f30",
+  "source_width": 128,
+  "source_height": 128,
   "asset": "assets/curseforge-icon.png",
-  "asset_sha256": "142c39ab1710fb3a764354a19c079e1058a1de8c116c2b264312907de074dec3",
+  "asset_sha256": "74951e3e3f63d1e1f487c840552aeabec5f2c582669a3ec174180b9adc15fcc3",
   "width": 400,
   "height": 400,
-  "treatment": "Original AI-generated illustration of a goblin in a speech bubble. The image is the project avatar and is separate from the bundled emote artwork."
+  "treatment": "The archived FeelsOkayMan avatar traced as SVG paths, with additional right-side clearance and thicker contours for small thumbnails. Rendered at 1600 pixels and reduced to 400 pixels.",
+  "rights": "The underlying emote artwork remains with its respective rights holders and is excluded from the addon code copyright.",
+  "reference_commit": "793d3538",
+  "reference_sha256": "dc44a4035fe3c30b6521c8e8744595491c0b4461108f0209e66b7faba28a19ec",
+  "vector": "assets/curseforge-icon.svg",
+  "vector_sha256": "acbb0d287658291e92cfca4177ff7a853bd12a0cc70bd0fed2ee82ac8e1e059d"
 }

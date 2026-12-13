@@ -6,7 +6,7 @@
 2. In chat, start a word with `:` followed by the first two letters of an emote name. Use Up and Down to preview matches.
 3. Press **Tab** to insert the highlighted name. Press **Enter** to send what’s in the chat box.
 
-Prefer to pick by sight? With chat open, click an emote in **Browse** to insert it. Use the star to save a favorite. With chat open, Shift-click an emote in a message to use it again.
+Prefer to pick by sight? With chat open, click an emote in **Browse** to insert it. Use the star to save a favorite, or Shift-click an emote in a message to insert it into open chat.
 
 ## Choose what appears in chat
 

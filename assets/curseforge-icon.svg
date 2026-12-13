@@ -1,1 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400"><defs><radialGradient id="v" cx="65%" cy="25%" r="85%"><stop stop-color="#633ab9"/><stop offset="1" stop-color="#28164c"/></radialGradient><linearGradient id="l" x2="0" y2="1"><stop stop-color="#ebff9b"/><stop offset="1" stop-color="#a0e858"/></linearGradient></defs><path fill="url(#v)" d="M0 0h400v400H0z"/><path fill="#1d113d" d="M55 187c0-74 62-125 145-125s145 51 145 125c0 77-55 132-145 132l-36-2-74 47 11-77Q55 254 55 187Z"/><path fill="url(#l)" d="M55 171C55 97 117 46 200 46s145 51 145 125c0 77-55 132-145 132l-36-2-74 47 11-77Q55 238 55 171Z"/><path d="M128 192q72 22 144-2c-5 46-33 73-72 73-40 0-65-26-72-71" fill="#271745"/><path fill="#ff849c" d="M160 249q40-41 80 0-40 31-80 0"/><rect x="128" y="111" rx="16" width="32" height="52" fill="#271745"/><path d="m236 123 38 15-38 14" fill="none" stroke="#271745" stroke-width="19" stroke-linejoin="round" stroke-linecap="round"/><path fill="#fff6c7" d="m325 25 10 29 29 10-29 10-10 29-10-29-29-10 29-10z"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254" width="400" height="400">
+<title>FeelsOkayMan</title>
+<desc>Vector adaptation of the archived Twitch Emotes WoW Forever icon. FeelsOkayMan on 7TV by TrippyColour. Underlying artwork belongs to its respective rights holders.</desc>
+<defs>
+  <radialGradient id="violet" cx=".52" cy=".45" r=".65">
+    <stop offset=".46" stop-color="#7834a7"/>
+    <stop offset=".74" stop-color="#4e1969"/>
+    <stop offset="1" stop-color="#250b38"/>
+  </radialGradient>
+</defs>
+<path fill="url(#violet)" d="M0 0H1254V1254H0Z"/>
+<g transform="translate(-12 11) scale(.976)" stroke="#0f1010" stroke-linejoin="round" stroke-linecap="round" stroke-width="14">
+  <path fill="#1351e6" d="M-35 1017Q98 867 704 954Q792 1085 890 1138Q972 1181 1026 1296H-35Z"/>
+  <path fill="#589a3b" d="M-44 1041Q-28 1006 47 961L843 1055Q811 1181 431 1153Q114 1130-9 1000Z"/>
+  <path fill="#39732c" stroke="none" d="M262 1061Q577 1146 783 1123L826 1072Z"/>
+  <path fill="#589a3b" d="M-42 663C31 503 82 379 185 335C288 109 500-15 690 152C816 64 991 59 1028 250C1077 269 1122 294 1132 319Q1181 333 1179 362Q1224 394 1209 420Q1238 465 1191 486Q1198 523 1147 544Q1109 596 1056 616Q1125 685 1143 782L1021 960C928 1102 675 1129 350 1090Q140 1061 16 990Q-30 936-42 850Z"/>
+  <g stroke="none" fill="#3c782b">
+    <path d="M-32 882Q153 1120 616 1091Q876 1081 1004 967Q878 1147 350 1082Q125 1049 20 984Z"/>
+    <path d="M311 779Q353 927 993 987L1025 951Z"/>
+    <path d="M857 605Q998 630 1114 573Q991 677 857 605Z"/>
+    <path d="M731 255Q790 280 826 327Q997 242 1142 329L1193 400L819 450Z"/>
+    <path d="M340 448Q422 493 495 491L406 440Z"/>
+    <path d="M758 294Q806 314 816 346L805 358Q806 327 768 309Z"/>
+    <path d="M568 652Q587 609 735 581Z"/>
+  </g>
+  <g fill="#0f1010" stroke="none">
+    <path d="M194 329Q166 398 153 450Q149 404 177 334Z"/>
+    <path d="M349 265C398 185 589 135 724 235Q721 198 683 153L695 149C723 176 738 214 737 248Q898 200 1032 244L1026 257Q882 216 742 261L792 316L771 311Q634 151 427 219Q390 235 349 265Z"/>
+    <path d="M370 377C462 361 478 284 634 278Q721 275 780 297L791 315C718 283 619 285 553 304C471 326 413 390 370 381Q365 380 370 377Z"/>
+    <path d="M758 294Q806 314 816 346L805 358Q806 327 768 309Z"/>
+    <path d="M568 652Q600 641 649 619L743 578Q710 611 568 652Z"/>
+    <path d="M845 597Q942 659 1052 609L1063 620Q1001 650 921 641L953 655Q870 630 845 597Z"/>
+  </g>
+  <path fill="#fff" stroke-width="12" d="M814 446Q927 350 1057 360Q1141 359 1209 419C1235 456 1202 485 1171 493Q994 556 822 496Z"/>
+  <path fill="#fff" stroke-width="12" d="M398 445C477 403 555 329 710 356Q794 370 833 408Q855 451 822 484C716 549 517 562 398 445Z"/>
+  <path fill="#589a3b" stroke-width="12" d="M811 349Q967 268 1129 317Q1175 330 1178 361Q1025 294 822 375Z"/>
+  <path fill="#589a3b" stroke-width="11" d="M817 380C930 318 1083 310 1177 360Q1219 385 1210 419Q1049 303 839 427Z"/>
+  <path fill="#589a3b" stroke-width="12" d="M810 363C776 318 615 298 518 349C459 381 422 409 369 410Q330 409 327 425C319 470 411 453 464 422C539 375 605 340 715 361Q787 373 832 406Q832 381 810 363Z"/>
+  <path fill="none" stroke-width="11" d="M426 516C552 617 830 578 831 499Q831 490 822 483"/>
+  <path fill="#101010" stroke="none" d="M531 423C551 341 705 348 705 436C705 495 665 523 605 523C545 523 511 487 531 423ZM929 425C954 343 1095 354 1097 438C1099 505 1038 528 985 520C934 513 909 480 929 425Z"/>
+  <g fill="#fff" stroke="none">
+    <circle cx="589" cy="400" r="16"/><circle cx="637" cy="423" r="23"/><circle cx="589" cy="444" r="14"/>
+    <circle cx="989" cy="399" r="15"/><circle cx="1034" cy="421" r="22"/><circle cx="990" cy="442" r="14"/>
+  </g>
+  <path fill="#c45b32" stroke-width="13" d="M359 718C415 693 437 743 511 775C635 829 1011 885 1140 778C1167 762 1210 818 1118 872C1147 916 1109 958 1034 961C838 982 480 930 369 857C308 815 301 744 359 718Z"/>
+  <path fill="#101010" stroke="none" d="M390 775C488 864 894 934 1117 864L1121 877C920 941 460 876 390 775Z"/>
+</g>
+</svg>

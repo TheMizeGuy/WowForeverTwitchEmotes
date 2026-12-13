@@ -32,7 +32,7 @@
       "caption": "Click an emote in Browse to insert its name in chat. Friends with the same emote enabled see the image. UI render.",
       "width": 840,
       "height": 473,
-      "sha256": "0b53f8573517639f7df50511080eb8ff49077537747b85000cd74095c5ffaebb",
+      "sha256": "96bd0eb9f87f87cfadec58f3c273b7284dccd2ff8eca55a045f8d21b9c781e22",
       "featured": true
     },
     {
@@ -41,7 +41,7 @@
       "caption": "In an open chat box, start with a colon and two characters. Use the arrows to preview matches, Tab to insert and Enter to send. Keyboard guide.",
       "width": 840,
       "height": 473,
-      "sha256": "a282320d34742fce317d72e45af31f9d4fea7ab5496d5649de53d5971a911a2d",
+      "sha256": "c43d23a1d17dab136a20e1ada06fdb12ac5fbc27a55905945c691374abc8fcdb",
       "featured": true
     },
     {
@@ -50,7 +50,7 @@
       "caption": "Open Settings to change the emote size, adjust playback speed or turn animation off. UI render.",
       "width": 840,
       "height": 473,
-      "sha256": "37a7ad7cf0ab15a29feaac4f69bf8846ed43ac3ebd4721716505c70207f3e782",
+      "sha256": "f8293ecbfe9daa7408f7be6769cce634b65d0fde3c1744bb773093ae92c8914d",
       "featured": true
     },
     {
@@ -59,7 +59,7 @@
       "caption": "Choose where you see emotes, from party and raid to guild chat and whispers. UI render.",
       "width": 840,
       "height": 473,
-      "sha256": "477a61b662036065dc4f9182db9808b81eabf72e79e6837235d73684d20d0d3c",
+      "sha256": "cd9ea566228c46a53ecb95b608a749ebef8a3e7d4c64abfa6d8cccde65569f67",
       "featured": true
     },
     {
@@ -68,7 +68,7 @@
       "caption": "Choose which enabled group supplies the artwork when emote names overlap. UI render.",
       "width": 840,
       "height": 473,
-      "sha256": "d1531b594d7e86e5d0f3ddf84d0bd994a23ac8c0018f21a95a90d1ae5b80c424",
+      "sha256": "6716ade01e418db247c65fb395ea55a98e61c0f8f432ce5e96cff5fc5d54257f",
       "featured": false
     }
   ]
