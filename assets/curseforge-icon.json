@@ -1,16 +1,10 @@
 {
-  "name": "FeelsOkayMan",
-  "source_page": "https://7tv.app/emotes/01GB46137R000BJ5HR8F6XV8J1",
-  "source_url": "https://cdn.7tv.app/emote/01GB46137R000BJ5HR8F6XV8J1/4x.webp",
-  "provider": "7TV",
-  "provider_owner": "TrippyColour",
-  "source_sha256": "afd555eb4b3f1331604f6e04173e3b6133af0b496674d66aea27898440602f30",
-  "source_width": 128,
-  "source_height": 128,
+  "name": "Chat bubble",
+  "source": "assets/curseforge-icon.svg",
+  "source_sha256": "32f2174479bb437f17dfc22f5f68c7fbf47e66178bd98ebbd651d723c26dd135",
   "asset": "assets/curseforge-icon.png",
-  "asset_sha256": "dc44a4035fe3c30b6521c8e8744595491c0b4461108f0209e66b7faba28a19ec",
-  "width": 1254,
-  "height": 1254,
-  "treatment": "High-resolution illustrated remaster of the referenced emote, preserving its expression with clean outlines on a deep purple background.",
-  "rights": "The underlying emote artwork remains with its respective rights holders and is excluded from the addon code copyright."
+  "asset_sha256": "0195f5d5ecaafbb1d2fccbcdb0ab7213cadbec8ed6fb5386e28946c9abca647a",
+  "width": 400,
+  "height": 400,
+  "treatment": "An original winking chat bubble on a violet background."
 }
