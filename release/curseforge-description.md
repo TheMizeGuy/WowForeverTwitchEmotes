@@ -12,7 +12,9 @@ Prefer to pick by sight? With chat open, click an emote in **Browse** to insert 
 
 - **Channels** lists the 66 groups in this download. Tick the groups you want and press **Done**.
 - **Browse** searches within the group you select. Check **Enabled in chat** to use its emotes. If a name stays plain, check its capitalization and look in **Browse → Hidden**.
-- **Settings** lets you change size, turn animation off and choose the chats that show emotes. If two groups share a name, select the one you prefer and click **Use for shared names**.
+- **Settings** lets you change size and turn animation off. If two groups share a name, select the one you prefer and click **Use for shared names**.
+
+**Nothing showing up?** Open `/te` → **Settings**. Check **Show emotes in chat** and the chat type you’re using. Turning the main switch off also turns off autocomplete.
 
 ## Can I add another channel?
 
