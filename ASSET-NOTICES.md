@@ -1,6 +1,6 @@
 # Artwork and attribution
 
-The CurseForge project icon is a high-resolution illustrated remaster of
+The CurseForge project icon is a vector adaptation of the archived avatar based on
 [FeelsOkayMan on 7TV](https://7tv.app/emotes/01GB46137R000BJ5HR8F6XV8J1), whose
 provider account is TrippyColour. Its source and final image hashes are recorded
 in `assets/curseforge-icon.json`. The underlying emote artwork remains with its

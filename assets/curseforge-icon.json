@@ -8,9 +8,13 @@
   "source_width": 128,
   "source_height": 128,
   "asset": "assets/curseforge-icon.png",
-  "asset_sha256": "dc44a4035fe3c30b6521c8e8744595491c0b4461108f0209e66b7faba28a19ec",
-  "width": 1254,
-  "height": 1254,
-  "treatment": "High-resolution illustrated remaster of the referenced emote, preserving its expression with clean outlines on a deep purple background.",
-  "rights": "The underlying emote artwork remains with its respective rights holders and is excluded from the addon code copyright."
+  "asset_sha256": "74951e3e3f63d1e1f487c840552aeabec5f2c582669a3ec174180b9adc15fcc3",
+  "width": 400,
+  "height": 400,
+  "treatment": "The archived FeelsOkayMan avatar traced as SVG paths, with additional right-side clearance and thicker contours for small thumbnails. Rendered at 1600 pixels and reduced to 400 pixels.",
+  "rights": "The underlying emote artwork remains with its respective rights holders and is excluded from the addon code copyright.",
+  "reference_commit": "793d3538",
+  "reference_sha256": "dc44a4035fe3c30b6521c8e8744595491c0b4461108f0209e66b7faba28a19ec",
+  "vector": "assets/curseforge-icon.svg",
+  "vector_sha256": "acbb0d287658291e92cfca4177ff7a853bd12a0cc70bd0fed2ee82ac8e1e059d"
 }
