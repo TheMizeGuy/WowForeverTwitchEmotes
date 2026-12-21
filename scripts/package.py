@@ -22,9 +22,9 @@ COMPRESSORS = ('libdeflate', 'zopfli', 'zlib')
 # client reads its game-type manifest (Standard for retail, Camelot for Forever) before the family one and the bare
 # TOC, so Mainline lists the numbers of both clients and the bare TOC lists every one.
 FLAVOR_TOCS = {
-    'TwitchEmotes.toc': '120105, 50504, 20506, 11509, 16001, 16002, 16100',
-    'TwitchEmotes_Mainline.toc': '120105, 16001, 16002, 16100',
-    'TwitchEmotes_Standard.toc': '120105',
+    'TwitchEmotes.toc': '120107, 50504, 20506, 11509, 16001, 16002, 16100',
+    'TwitchEmotes_Mainline.toc': '120107, 16001, 16002, 16100',
+    'TwitchEmotes_Standard.toc': '120107',
     'TwitchEmotes_Camelot.toc': '16001, 16002, 16100',
     'TwitchEmotes_Mists.toc': '50504',
     'TwitchEmotes_TBC.toc': '20506',

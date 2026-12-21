@@ -9,7 +9,7 @@ SCRIPTS = Path(__file__).resolve().parents[1] / 'scripts'
 check_interface = runpy.run_path(str(SCRIPTS / 'check-interface.py'))
 HEADER = ('Region!STRING:0|BuildConfig!HEX:16|CDNConfig!HEX:16|KeyRing!HEX:16|BuildId!DEC:4|'
           'VersionsName!String:0|ProductConfig!HEX:16\n## seqn = 4115537\n')
-LIVE = {'wow': '12.1.5.70783', 'wow_classic': '5.5.4.70631', 'wow_anniversary': '2.5.6.70577',
+LIVE = {'wow': '12.1.7.71586', 'wow_classic': '5.5.4.70631', 'wow_anniversary': '2.5.6.70577',
         'wow_classic_era': '1.15.9.70576', 'wowf': '1.60.1.70755'}
 
 
@@ -37,7 +37,7 @@ class CheckInterfaceTest(unittest.TestCase):
         results = check_interface['check'](self.fetcher({p: response(v) for p, v in LIVE.items()}), self.tocs)
         self.assertEqual([ok for ok, _ in results], [True] * 5)
         self.assertEqual(self.urls, [f'https://us.version.battle.net/{p}/versions' for p in LIVE])
-        self.assertIn('wow 12.1.5.70783: interface 120105 OK in TwitchEmotes_Standard.toc, TwitchEmotes_Mainline.toc, TwitchEmotes.toc', results[0][1])
+        self.assertIn('wow 12.1.7.71586: interface 120107 OK in TwitchEmotes_Standard.toc, TwitchEmotes_Mainline.toc, TwitchEmotes.toc', results[0][1])
         self.assertIn('wowf 1.60.1.70755: interface 16001 OK', results[4][1])
         self.assertIn('TwitchEmotes_Camelot.toc', results[4][1])
 
