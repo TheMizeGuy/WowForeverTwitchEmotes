@@ -66,10 +66,10 @@ was audited against: 120107, 50504, 20506, 11509, and 16001. The three manifests
 can read (`_Camelot`, `_Mainline` and `TwitchEmotes.toc`) also list 16002 and 16100, the
 numbers a 1.60.2 or 1.61.0 patch would carry, so the addon is not flagged out of date when
 either arrives.
-**Fully exit and restart WoW after installing 3.2.3**, including updates from an earlier
-build: `/reload` alone can leave newly installed textures as green boxes until the client
-restarts. Later Lua-only updates take `/reload`; new textures or a changed TOC require a
-restart. Preferences and usage are saved in `ForeverEmotesDB`, one table per client. Since
+If the game is running, type `/reload` after an install or an update: it loads new files and
+changed manifests too. If an emote still shows as a green box after that, restart WoW; it
+happened once, on a WoW Forever beta client that was running while its textures were replaced.
+Preferences and usage are saved in `ForeverEmotesDB`, one table per client. Since
 3.0.1 the addon keeps existing 3.x preferences and usage counts and imports nothing from
 other emote addons.
 If preferences reset, `/te status` reports the settings received during startup and
